@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Моє Портфоліо</title>
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <!-- Блок 1: Заголовок -->
+    <section class="card">
+      <h1 class="card-title">Моє портфоліо</h1>
+      <p class="muted">Вітаю! Це мій перший практичний проєкт в Electron.</p>
+    </section>
+
+    <!-- Блок 2: Навички -->
+    <section class="card">
+      <h2 class="card-title">Мої навички</h2>
+      <ul class="list">
+        <li>HTML5 — Основи</li>
+        <li>CSS — Базові стилі</li>
+        <li>JavaScript — Початківець</li>
+        <li>Electron — Встановлення та запуск</li>
+      </ul>
+    </section>
+
+    <!-- Блок 3: Проєкти -->
+    <section class="card">
+      <h2 class="card-title">Мої проєкти</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Назва проєкту</th>
+              <th>Технологія</th>
+              <th>Статус</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Перший додаток</td>
+              <td>Electron.js</td>
+              <td><span class="badge">В процесі</span></td>
+            </tr>
+            <tr>
+              <td>Портфоліо</td>
+              <td>HTML/CSS</td>
+              <td><span class="badge badge--success">Готово</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
